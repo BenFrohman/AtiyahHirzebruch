@@ -3,8 +3,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23652971.svg)](https://doi.org/10.5281/zenodo.23652971) [![License: Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 
-**Status:** literature counterexample to the *integral* Hodge conjecture.
-**Not** a counterexample to Clay rational Hodge.
+Literature record of the Atiyah–Hirzebruch torsion counterexample to the *integral* Hodge conjecture (distinct from the rational Hodge conjecture).
 **Author:** Benjamin Stanley Frohman (@BenFrohman)
 **License:** Apache-2.0. © 2026 Benjamin Stanley Frohman.
 
